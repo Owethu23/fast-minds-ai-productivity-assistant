@@ -35,6 +35,14 @@ export function AppShell({ children }: { children: ReactNode }) {
         <main className="min-w-0 flex-1 px-5 py-8 md:px-10 md:py-10">
           <div className="mx-auto w-full max-w-5xl">{children}</div>
         </main>
+        <footer
+          className="border-t border-border px-5 py-5 md:px-10"
+          style={{ color: "#8B8FA8" }}
+        >
+          <p className="mx-auto w-full max-w-5xl text-center text-xs">
+            Built by Owethu · Fast Minds AI Productivity
+          </p>
+        </footer>
       </div>
     </div>
   );
