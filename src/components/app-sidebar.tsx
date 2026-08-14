@@ -64,6 +64,12 @@ export function SidebarBrand() {
       <div className="leading-tight">
         <p className="font-display text-[15px] font-semibold text-foreground">Fast Minds</p>
         <p className="meta-label">AI Productivity</p>
+        <p
+          className="mt-1.5 text-[11px] leading-snug"
+          style={{ color: "#8B8FA8" }}
+        >
+          Outworking lazy, one task at a time.
+        </p>
       </div>
     </div>
   );
