@@ -89,7 +89,7 @@ Deployment is covered in [DEPLOY.md](DEPLOY.md).
 
 It is not prefixed with `VITE_`, so Vite never inlines it into the browser bundle and it stays on the server. `.env.example` holds the placeholder; commit that file and never the real `.env`.
 
-Where to get the key: open [the Lovable project](https://lovable.dev/projects/54c36ceb-3681-4ec7-8aeb-f8dc8027359a), go to Secrets, and copy the `LOVABLE_API_KEY` value (Lovable's docs: <https://docs.lovable.dev/features/secrets>).
+Where to get the key: open [the Lovable project](https://lovable.dev/projects/54c36ceb-3681-4ec7-8aeb-f8dc8027359a), go to Secrets, and copy the `LOVABLE_API_KEY` value (Lovable's docs: https://docs.lovable.dev/features/secrets).
 
 ## What this does and does not do
 
