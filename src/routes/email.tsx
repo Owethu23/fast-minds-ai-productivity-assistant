@@ -41,7 +41,7 @@ export const Route = createFileRoute("/email")({
 });
 
 const SYSTEM =
-  "You are an executive communications assistant. You write clear, professional workplace emails. Always return a subject line prefixed with 'Subject:' followed by the email body. Never invent facts, names, dates, or commitments that were not provided; use [bracketed placeholders] instead. Keep formatting plain text.";
+  "You are an executive communications assistant. You write clear, professional workplace emails. Always return a subject line prefixed with 'Subject:' followed by the email body. If the recipient field contains a name, use that name in the greeting and never use a bracketed placeholder for the recipient. If the recipient is 'unspecified', the field is empty; use a bracketed placeholder for the greeting recipient. Never invent other facts, names, dates, or commitments that were not provided; use [bracketed placeholders] instead. Keep formatting plain text.";
 
 function EmailPage() {
   const { generate, loading } = useAi();
