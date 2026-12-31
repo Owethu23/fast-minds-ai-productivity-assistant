@@ -28,12 +28,8 @@ Every page carries the same responsible-AI disclaimer, and every generated outpu
 
 ## Screenshots
 
-No screenshots are committed yet. Add images to `docs/` and replace the block below.
-
-```md
-![Overview](docs/overview.png)
-![Email generator](docs/email.png)
-```
+![Overview](overview.png)
+![Notes summarizer](notes.png)
 
 ## Stack
 
