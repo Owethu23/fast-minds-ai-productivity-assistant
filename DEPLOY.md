@@ -14,12 +14,12 @@ bun run preview
 
 This project lives in Lovable and Lovable generates and manages its `LOVABLE_API_KEY`, so there is nothing to configure.
 
-1. Open the project at <https://lovable.dev/projects/54c36ceb-3681-4ec7-8aeb-f8dc8027359a>.
+1. Open the project at https://lovable.dev/projects/54c36ceb-3681-4ec7-8aeb-f8dc8027359a.
 2. Click **Publish** in the top right of the editor, next to Share.
 3. Keep or edit the suggested `<your-app>.lovable.app` address, then click **Publish** again. The dialog runs its security checks and shows the live link when the deploy finishes.
 4. After that, publishing again is the way to ship new work: open the dialog and click **Publish changes**. The live site keeps serving the last published version until you do.
 
-A custom domain is added from **More â Domains** in the project toolbar (paid plans). Lovable handles the DNS records and the certificate.
+A custom domain is added from **More → Domains** in the project toolbar (paid plans). Lovable handles the DNS records and the certificate.
 
 Commits pushed to the connected branch sync back into the editor, so avoid force-pushing or rebasing commits that are already pushed.
 
@@ -27,7 +27,7 @@ Commits pushed to the connected branch sync back into the editor, so avoid force
 
 Use this if you need the app on your own Vercel account.
 
-1. Import the repository at <https://vercel.com/new>.
+1. Import the repository at https://vercel.com/new.
 2. Set **Install Command** to `bun install`. Vercel detects Bun from `bun.lock`.
 3. Set **Build Command** to `bun run build`.
 4. Add an environment variable named `LOVABLE_API_KEY`, set for Production, Preview and Development. Copy the value from the Lovable project's Secrets.
